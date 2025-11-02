@@ -65,7 +65,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: durgaprasad1561/k8sfes104d:v2
+          image: durgaprasad1561/k8sbes201d:v1
           ports:
             - containerPort: 8080
           env:
@@ -98,7 +98,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: durgaprasad1561/k8sfes104d:v2
+          image: durgaprasad1561/k8sfes201d:v1
           ports:
             - containerPort: 8080
           env:
